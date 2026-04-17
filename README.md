@@ -18,7 +18,7 @@
 
 ## 可自定义风格
 
-本插件职业与技能基于仓库中的 class.json 文件，可更改并结合 prompt 工程进行模组创作
+本插件职业与技能基于仓库中的 class.json 文件，可更改并结合 prompt 工程以及知识书功能进行模组创作
 
 ## 安装方式
 
@@ -27,3 +27,6 @@
 1. 进入 AstrBot 的插件存放目录。
 2. 使用 Git 克隆本仓库：
    git clone [https://github.com/Xiaotouming12138/astrbot_plugin_dnd_gm](https://github.com/Xiaotouming12138/astrbot_plugin_dnd_gm)
+
+## PS
+本插件计算框架较为简单，无法进行”子职业“ ”被动能力“等逻辑处理
