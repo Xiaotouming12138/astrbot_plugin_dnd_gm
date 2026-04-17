@@ -1,0 +1,144 @@
+{
+  "dnd_classes": [
+    {
+      "class_name": "战士",
+      "attack_proficiency": "strength",
+      "spell_proficiency": "intelligence",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "回复复苏"], "resources": { "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["动作如潮"], "resources": { "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["摔绊攻击", "缴械攻击", "推送攻击"], "resources": { "卓越骰": 4, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "卓越骰": 4, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": [], "resources": { "卓越骰": 4, "action": 2, "bonus_action": 1 } },
+        { "level": 6, "features": [], "resources": { "卓越骰": 4, "action": 2, "bonus_action": 1 } },
+        { "level": 7, "features": ["恐吓攻击", "灵巧招架"], "resources": { "卓越骰": 5, "action": 2, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "卓越骰": 5, "action": 2, "bonus_action": 1 } },
+        { "level": 9, "features": ["不屈重骰"], "resources": { "卓越骰": 5, "action": 2, "bonus_action": 1 } },
+        { "level": 10, "features": ["鼓舞攻击", "挑衅攻击"], "resources": { "卓越骰": 5, "action": 2, "bonus_action": 1 } },
+        { "level": 11, "features": [], "resources": { "卓越骰": 5, "action": 3, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "卓越骰": 5, "action": 3, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "牧师",
+      "attack_proficiency": "strength",
+      "spell_proficiency": "intelligence",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "治愈真言", "曳光弹", "圣火术"], "resources": { "spell_slot_level_1": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["引导神力：驱散死灵"], "resources": { "引导神力": 1, "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["定身术", "灵体武器"], "resources": { "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["灵体卫士", "昼明术"], "resources": { "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 6, "features": [], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 7, "features": ["放逐术"], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 9, "features": ["焰击术", "群体疗伤术"], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 10, "features": ["神圣干预"], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 11, "features": ["医疗术", "剑刃壁障"], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "引导神力": 2, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 1, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "法师",
+      "attack_proficiency": "dexterity",
+      "spell_proficiency": "intelligence",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "火焰箭", "魔法飞弹", "护盾术"], "resources": { "spell_slot_level_1": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["繁彩球", "狂笑术"], "resources": { "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["迷踪步", "灼热射线"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": ["羽落术"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["火球术", "闪电束", "飞行术"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 6, "features": ["催眠图纹"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 7, "features": ["冰风暴", "任意门"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 9, "features": ["寒冰锥", "怪物定身术"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 10, "features": ["毕格比之手"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 11, "features": ["解体术", "连锁闪电"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 1, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "吟游诗人",
+      "attack_proficiency": "dexterity",
+      "spell_proficiency": "charisma",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "恶毒嘲笑", "狂笑术","交友术","诗人激励"], "resources": { "诗人激励": 3, "spell_slot_level_1": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["休止曲"], "resources": { "诗人激励": 3, "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["防御剑舞", "灵活剑舞", "挥砍剑舞"], "resources": { "诗人激励": 3, "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["催眠图纹"], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 6, "features": [], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 7, "features": ["高等隐形术"], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 1, "action": 2, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 9, "features": ["唤醒死者"], "resources": { "诗人激励": 4, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 1, "action": 2, "bonus_action": 1 } },
+        { "level": 10, "features": ["魔法秘密"], "resources": { "诗人激励": 5, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 11, "features": ["奥托迷舞"], "resources": { "诗人激励": 5, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 2, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "诗人激励": 5, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "spell_slot_level_4": 3, "spell_slot_level_5": 2, "spell_slot_level_6": 1, "action": 2, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "圣骑士",
+      "attack_proficiency": "strength",
+      "spell_proficiency": "charisma",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "圣疗"], "resources": { "圣疗池": 5, "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["至圣斩"], "resources": { "圣疗池": 10, "spell_slot_level_1": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["引导神力：神圣武器"], "resources": { "圣疗池": 15, "引导神力": 1, "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "圣疗池": 20, "引导神力": 1, "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["寻获战马"], "resources": { "圣疗池": 25, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 6, "features": ["激活保护光环"], "resources": { "圣疗池": 30, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 7, "features": [], "resources": { "圣疗池": 35, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "圣疗池": 40, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 9, "features": ["致盲斩"], "resources": { "圣疗池": 45, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 10, "features": ["激活勇气光环"], "resources": { "圣疗池": 50, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 11, "features": ["强化至圣斩"], "resources": { "圣疗池": 55, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "圣疗池": 60, "引导神力": 1, "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 2, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "游侠",
+      "attack_proficiency": "dexterity",
+      "spell_proficiency": "intelligence",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "猎人印记"], "resources": { "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["诱捕打击"], "resources": { "spell_slot_level_1": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["巨像杀手", "兽群克星"], "resources": { "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "spell_slot_level_1": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["刺石阵"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 6, "features": [], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 7, "features": ["逃脱策略"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 9, "features": ["闪电箭"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 10, "features": ["伪装"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 2, "action": 2, "bonus_action": 1 } },
+        { "level": 11, "features": ["旋风斩", "箭雨"], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 2, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "spell_slot_level_1": 4, "spell_slot_level_2": 3, "spell_slot_level_3": 3, "action": 2, "bonus_action": 1 } }
+      ]
+    },
+    {
+      "class_name": "邪术士",
+      "attack_proficiency": "dexterity",
+      "spell_proficiency": "charisma",
+      "bow_proficiency": "dexterity",
+      "levels": [
+        { "level": 1, "features": ["近战攻击", "远程攻击", "魔能爆", "脆弱诅咒","交友术"], "resources": { "契约法术位": 1, "法术位等级": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 2, "features": ["苦痛魔爆", "斥力魔爆"], "resources": { "契约法术位": 2, "法术位等级": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 3, "features": ["迷踪步", "召唤魔宠"], "resources": { "契约法术位": 2, "法术位等级": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 4, "features": [], "resources": { "契约法术位": 2, "法术位等级": 2, "action": 1, "bonus_action": 1 } },
+        { "level": 5, "features": ["火球术", "飞行术"], "resources": { "契约法术位": 2, "法术位等级": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 6, "features": ["黑暗法术"], "resources": { "契约法术位": 2, "法术位等级": 3, "action": 1, "bonus_action": 1 } },
+        { "level": 7, "features": ["任意门"], "resources": { "契约法术位": 2, "法术位等级": 4, "action": 1, "bonus_action": 1 } },
+        { "level": 8, "features": [], "resources": { "契约法术位": 2, "法术位等级": 4, "action": 1, "bonus_action": 1 } },
+        { "level": 9, "features": ["怪物定身术", "疫病术"], "resources": { "契约法术位": 2, "法术位等级": 5, "action": 1, "bonus_action": 1 } },
+        { "level": 10, "features": [], "resources": { "契约法术位": 2, "法术位等级": 5, "action": 1, "bonus_action": 1 } },
+        { "level": 11, "features": ["律令：震慑"], "resources": { "契约法术位": 3, "法术位等级": 5, "玄秘秘法": 1, "action": 1, "bonus_action": 1 } },
+        { "level": 12, "features": [], "resources": { "契约法术位": 3, "法术位等级": 5, "玄秘秘法": 1, "action": 1, "bonus_action": 1 } }
+      ]
+    }
+  ]
+}
