@@ -18,7 +18,7 @@
 
 ## 可自定义风格
 
-本插件职业与技能基于仓库中的 class.json 文件，可更改并结合 prompt 工程以及知识书功能进行模组创作
+本插件职业与技能基于仓库中的 class.json 文件，可更改并结合知识书功能进行模组创作
 
 ## 安装方式
 
@@ -29,4 +29,6 @@
    git clone [https://github.com/Xiaotouming12138/astrbot_plugin_dnd_gm](https://github.com/Xiaotouming12138/astrbot_plugin_dnd_gm)
 
 ## PS
-本插件计算框架较为简单，无法进行”子职业“ ”被动能力“等逻辑处理
+* **提示词**：可以参考仓库中的 deafalt_prompt.txt 作为约束用提示词
+* **职业表格**：仓库中默认职业表格较为简略，并不全面
+* **架构简单**：本插件计算框架较为简单，无法进行 “子职业” “被动能力” 等逻辑处理
