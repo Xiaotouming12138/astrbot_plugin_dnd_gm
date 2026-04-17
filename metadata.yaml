@@ -1,5 +1,5 @@
 name: astrbot_plugin_dnd_gm
-display_name: DND GM 插件
+display_name: DND GM
 desc: 让 AI 担任 DND GM，利用函数工具使 AI 进行属性鉴定、战斗计算、玩家数据管理（创建/查询/更新角色）、回合与休息刷新。
 version: v1.0.0
 author: Xiaotouming12138
